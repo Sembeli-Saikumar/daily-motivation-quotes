@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+  background-size: 400% 400%;
+  animation: bgAnimation 10s ease infinite;
+  transition: background 1s ease;
+}
+
+@keyframes bgAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#quoteBox {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  color: #333;
+  max-width: 600px;
+  transition: all 0.5s ease;
+}
+
+#quoteBox:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.7);
+}
+
+#quoteText {
+  font-weight: 500;
+  font-style: italic;
+}
+
+.add-quote-box {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#userQuote {
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+#userQuote::placeholder {
+  color: #555;
+  opacity: 0.8;
+}
+
+#quoteList {
+  list-style: none;
+  padding: 0;
+}
+
+#quoteList li {
+  margin: 5px 0;
+  font-style: italic;
+}
+
